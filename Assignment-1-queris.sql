@@ -8,6 +8,8 @@ Create database mern_web_db;
 
 use mern_web_db;
 
+-- ---------------------------------------------------------------------------------
+
 create table departments (
 department_id INT primary key auto_increment,
 department_name VARCHAR(50) UNIQUE NOT NULL,
